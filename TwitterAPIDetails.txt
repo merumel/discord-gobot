@@ -1,0 +1,7 @@
+project:default-twitter-app
+api-key:
+api-key-secret:
+bearer-token:
+
+client-id:
+client-secret:
